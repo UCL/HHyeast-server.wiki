@@ -1,4 +1,4 @@
-The Azure server is `hhyeast.ukwest.cloudapp.azure.com`, for now the only user is `ilektra`. The process (like, 4 commands) to start it from ssh is in the `README`.
+The Azure server is `hhyeast.ukwest.cloudapp.azure.com`, for now the only user is `ilektra` and both Ilektra and Asif have access to it. The process (like, 4 commands) to start it from ssh is in the `README`.
 
 uptimerobot has been setup uptimerobot to email Ilektra and Asif if the server is down. A service has also been setup to re-start the hhyeast-server whenever the machine is restarted (see wiki and #56 ). This is our ultimate failsafe: if the server is down for some reason and Ilektra is not around to ssh to it and fix it, any one of us (RSDG) can log in to the Azure portal and re-start the VM (hhserver297vm in the hhserver297rg resource group), and the hhyeast-server will be started at boot time as well.
 
